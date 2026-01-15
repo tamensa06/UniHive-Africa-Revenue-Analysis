@@ -31,7 +31,7 @@ Access assessments aligned with university curricula
 
 Content is tailored to each institution, ensuring relevance and adoption.
 
-####🚀 Current Status
+#### 🚀 Current Status
 
 Pilot Institution: Federal University Lokoja
 
@@ -72,17 +72,17 @@ Expansion Goal: Scale across Nigerian universities and eventually Africa
 
 4. Strategic Paralysis
 
-Consequences included:
+. Consequences included:
 
-Poor cash-flow planning
+. Poor cash-flow planning
 
-Investor skepticism
+. Investor skepticism
 
-Delayed market expansion
+. Delayed market expansion
 
-Erosion of team confidence
+. Erosion of team confidence
 
-🎯 Project Objectives
+#### 🎯 Project Objectives
 
 Identify and quantify revenue patterns
 
@@ -96,7 +96,7 @@ Deliver actionable strategic recommendations
 
 Establish benchmarks for new universities
 
-✅ Success Criteria
+#### ✅ Success Criteria
 
 Clear identification of seasonal cycles
 
@@ -106,118 +106,119 @@ Forecasts supporting confident expansion
 
 Framework for ongoing monitoring
 
-🧪 Methodology
-Data Collection
+#### 🧪 Methodology
+##### Data Collection
 
-Source: Paystack transaction records
+1. Source: Paystack transaction records
 
-Granularity: Monthly aggregated revenue
+2. Granularity: Monthly aggregated revenue
 
-Period: October 2023 – October 2025
+3. Period: October 2023 – October 2025
 
-Data Preparation
+##### Data Preparation
 
-Converted dates to pandas datetime format
+1. Converted dates to pandas datetime format
 
-Set monthly periods as time-series index
+2. Set monthly periods as time-series index
 
-Validated integrity and missing values
+4. Validated integrity and missing values
 
-Mapped academic calendar phases
+5. Mapped academic calendar phases
 
-📊 Revenue Summary (Sample)
+##### 📊 Revenue Summary (Sample)
 Month	Revenue (₦)	Academic Context
-Apr 2024	92,700	Peak semester
-Jun 2024	1,000	Exams
-Oct–Dec 2024	~0	Long vacation
-Mar 2025	67,600	Semester peak
-Oct 2025	9,360	Mid-semester
-🔍 Exploratory Data Analysis
-Key Statistics
+. Apr 2024	92,700	Peak semester
+. Jun 2024	1,000	Exams
+. Oct–Dec 2024	~0	Long vacation
+. Mar 2025	67,600	Semester peak
+. Oct 2025	9,360	Mid-semester
 
-Mean: ₦25,388
+#### 🔍 Exploratory Data Analysis
+1. Key Statistics
 
-Median: ₦12,400
+. Mean: ₦25,388
 
-Std Dev: ₦29,672
+. Median: ₦12,400
 
-Range: ₦0 – ₦92,700
+. Std Dev: ₦29,672
+
+. Range: ₦0 – ₦92,700
 
 The distribution is right-skewed, indicating revenue concentration in peak months.
 
-📆 Academic Calendar Correlation
+#### 📆 Academic Calendar Correlation
 
 Revenue strongly correlates with Nigerian university calendars.
 
-Academic Phase	Avg Revenue (₦)	% of Annual
-Semester Start	47,070	45%
-Early Semester	39,400	19%
-Mid-Semester	10,120	5%
-Exams	2,200	1%
-Vacation	~1,700	3%
+. Academic Phase	Avg Revenue (₦)	% of Annual
+. Semester Start	47,070	45%
+. Early Semester	39,400	19%
+. Mid-Semester	10,120	5%
+. Exams	2,200	1%
+. Vacation	~1,700	3%
 
 Correlation coefficient: r = 0.81
 
-🔎 Time Series Decomposition (STL)
+#### 🔎 Time Series Decomposition (STL)
 Components
 
-Trend: Growth → stabilization → slight decline
+. Trend: Growth → stabilization → slight decline
 
-Seasonality: Explains 68% of revenue variance
+. Seasonality: Explains 68% of revenue variance
 
-Residuals: Small and random
+. Residuals: Small and random
 
-Interpretation
+#### Interpretation
 
 Revenue variation is systematic, not random—confirming predictability.
 
-🧠 Stationarity Testing
+##### 🧠 Stationarity Testing
 
-Test: Augmented Dickey-Fuller
+. Test: Augmented Dickey-Fuller
 
-Result: Stationary after seasonal adjustment
+. Result: Stationary after seasonal adjustment
 
 Implication: Suitable for ARIMA modeling without differencing
 
-📈 ARIMA Modeling
+##### 📈 ARIMA Modeling
 Model Selected
 
 ARIMA(2,0,0)
 
 Performance
 
-R²: ~0.72
+. R²: ~0.72
 
-Residuals: White noise (Ljung–Box p > 0.05)
+. Residuals: White noise (Ljung–Box p > 0.05)
 
-Assumptions: Normality and homoscedasticity satisfied
+. Assumptions: Normality and homoscedasticity satisfied
 
-Interpretation
+#### Interpretation
 
 Revenue depends primarily on the previous two months, modulated by seasonality.
 
-🔮 Revenue Forecast (Nov 2025 – Oct 2026)
+##### 🔮 Revenue Forecast (Nov 2025 – Oct 2026)
 Month	Forecast (₦)	Launch Suitability
-Dec 2025	1,800	Very Poor
-Feb 2026	28,700	Good
-Mar 2026	58,300	Excellent
-Apr 2026	43,600	Excellent
-Aug 2026	51,200	Excellent
+. Dec 2025	1,800	Very Poor
+. Feb 2026	28,700	Good
+. Mar 2026	58,300	Excellent
+. Apr 2026	43,600	Excellent
+. Aug 2026	51,200	Excellent
 
 Projected Annual Revenue: ₦275,200
 
-🟢 Optimal Launch Timing
+### 🟢 Optimal Launch Timing
 ✅ Primary Recommendation
 
-March 2026
+. March 2026
 
 Highest forecasted revenue
 
-Low uncertainty
+. Low uncertainty
 
 Sustained follow-through into April
 
-Peak student engagement
+Peak student engagement,
 
 🟡 Alternative
 
@@ -227,45 +228,45 @@ Strong new-session momentum
 
 Slightly shorter revenue runway
 
-📌 Key Strategic Insights
+#### 📌 Key Strategic Insights
 1. Business Model Is Viable
 
-The decline is cyclical, not structural failure.
+ The decline is cyclical, not structural failure.
 
 2. Single-Campus Ceiling
 
-Growth requires multi-university expansion.
+ Growth requires multi-university expansion.
 
 3. Extreme Revenue Concentration
 
-Nearly 70% of revenue occurs in 4 months → requires cash reserves.
+ Nearly 70% of revenue occurs in 4 months → requires cash reserves.
 
-📆 Marketing & Expansion Strategy
+#### 📆 Marketing & Expansion Strategy
 Hyper-Seasonal Marketing
 
 Allocate 70% of budget to Jan–Feb and Jun–Jul
 
 Pause acquisition during exams and vacations
 
-Wave-Based Expansion
+##### Wave-Based Expansion
 
-Wave 1: March 2026 (3–5 universities)
+. Wave 1: March 2026 (3–5 universities)
 
-Wave 2: August 2026 (3–5 universities)
+. Wave 2: August 2026 (3–5 universities)
 
-Wave 3: March 2027 (10–15 universities)
+. Wave 3: March 2027 (10–15 universities)
 
 💰 Cash Management Recommendations
 
-Maintain 9 months operating reserves
+. Maintain 9 months operating reserves
 
-Offer installment payments
+. Offer installment payments
 
-Develop off-peak revenue streams
+. Develop off-peak revenue streams
 
-Align vendor payments with cycles
+. Align vendor payments with cycles
 
-🧩 Business Problems Solved
+#### 🧩 Business Problems Solved
 Problem	Resolution
 Revenue panic	Proven cyclical, not failing
 Expansion paralysis	Statistically optimal launch window
